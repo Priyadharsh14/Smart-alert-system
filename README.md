@@ -1,4 +1,4 @@
-# Smart-alert-system 🚨
+# Smart-alert-system 
 This project aims to create a smart surveillance system using an ESP32 microcontroller,
 which integrates a flame sensor and an ultrasonic sensor to detect fire and movement,
 respectively.
